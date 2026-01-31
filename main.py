@@ -1,0 +1,2 @@
+x= nmae
+print x
